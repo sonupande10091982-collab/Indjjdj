@@ -1,0 +1,6 @@
+{
+  "name": "DeskOS TV",
+  "description": "TV-first Android desktop workspace with Google Drive integration, SAF File Explorer, LAN SMB/WebDAV storage, PDF Studio, Media3 player, Notes, and Calculator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

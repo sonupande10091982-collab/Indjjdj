@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DeskOS TV</string>
+    <string name="tv_tagline">Your TV. Your workspace.</string>
+    <string name="home_eyebrow">A desktop experience for Android TV</string>
+    <string name="home_title">Everything in one\ncalm workspace.</string>
+    <string name="home_subtitle">A TV-first desktop with SAF file management, Google Drive OAuth, LAN storage, PDF Studio and a dedicated Media3 workspace.</string>
+    <string name="action_open_workspace">Open workspace</string>
+    <string name="action_manage_storage">Manage storage</string>
+    <string name="cd_brand_logo">DeskOS TV logo</string>
+    <string name="cd_wallpaper_bg">Selected desktop wallpaper</string>
+    <string name="cd_close">Close window</string>
+    <string name="cd_minimize">Minimize window</string>
+    <string name="cd_maximize">Maximize or restore window</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_refresh">Refresh</string>
+    <string name="cd_search">Search</string>
+    <string name="cd_settings">System settings</string>
+    <string name="cd_play_pause">Play or pause</string>
+    <string name="cd_next_page">Next page</string>
+    <string name="cd_prev_page">Previous page</string>
+    <string name="cd_zoom_in">Zoom in</string>
+    <string name="cd_zoom_out">Zoom out</string>
+    <string name="cd_rotate_page">Rotate page</string>
+    <string name="cd_delete">Delete</string>
+    <string name="cd_rename">Rename</string>
+    <string name="cd_copy">Copy</string>
+    <string name="cd_move">Move</string>
+    <string name="cd_upload">Upload</string>
+    <string name="cd_download">Download</string>
+    <string name="cd_create_folder">Create folder</string>
+    <string name="cd_add">Add</string>
+</resources>
